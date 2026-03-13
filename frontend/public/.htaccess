@@ -1,0 +1,19 @@
+# Configuração para React Router em subdiretório
+# Este arquivo é copiado automaticamente para dist/ durante o build pelo Vite
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /fanaticos/fanaticos_frontend/
+  
+  # NUNCA reescrever arquivos estáticos (JS, CSS, imagens, fontes, etc.)
+  RewriteCond %{REQUEST_URI} \.(js|css|png|jpg|jpeg|gif|ico|svg|woff|woff2|ttf|eot|webp|json|map)$ [NC]
+  RewriteRule . - [L]
+  
+  # Não reescrever se for um arquivo existente (assets, imagens, etc.)
+  RewriteCond %{REQUEST_FILENAME} !-f
+  # Não reescrever se for um diretório existente
+  RewriteCond %{REQUEST_FILENAME} !-d
+  
+  # Redirecionar todas as outras requisições para index.html (permite React Router funcionar)
+  RewriteRule . /fanaticos/fanaticos_frontend/index.html [L]
+</IfModule>

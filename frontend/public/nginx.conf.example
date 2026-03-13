@@ -1,0 +1,6 @@
+# Configuração para Nginx - React Router em subdiretório
+# Ajuste o caminho conforme necessário
+
+location /fanaticos/fanaticos_frontend/ {
+    try_files $uri $uri/ /fanaticos/fanaticos_frontend/index.html;
+}

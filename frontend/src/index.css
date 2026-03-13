@@ -1,0 +1,37 @@
+/* Tema esportivo - Fanáticos Licenciados */
+:root {
+  --cor-primaria: #c41e3a;
+  --cor-primaria-escura: #9a1830;
+  --cor-secundaria: #1a1a2e;
+  --cor-fundo: #0f0f1a;
+  --cor-card: #16213e;
+  --cor-texto: #e8e8e8;
+  --cor-texto-suave: #a0a0a0;
+  --cor-destaque: #ffd700;
+  --sombra: 0 4px 20px rgba(0,0,0,0.4);
+  --radius: 12px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', 'Oswald', 'Roboto Condensed', sans-serif;
+  background: var(--cor-fundo);
+  color: var(--cor-texto);
+  min-height: 100vh;
+  line-height: 1.5;
+}
+
+a {
+  color: var(--cor-primaria);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: var(--cor-destaque);
+}

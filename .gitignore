@@ -1,0 +1,43 @@
+# Dependências
+node_modules/
+
+# Build / output
+frontend/dist/
+
+# Configuração com credenciais / ambiente (usar os .example como base)
+backend/config.php
+frontend/src/config/settings.js
+
+# Variáveis de ambiente
+.env
+.env.local
+.env.*.local
+
+# Logs
+backend/logs/
+*.log
+npm-debug.log*
+
+# Uploads (imagens enviadas pelo painel — opcional: remova se quiser versionar)
+# backend/uploads/
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Cache
+.cache/
+*.cache
+
+# Temporários
+*.tmp
+*.temp
+*.bak
